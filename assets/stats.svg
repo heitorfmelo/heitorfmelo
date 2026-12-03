@@ -9,7 +9,7 @@
 <text x="20" y="82" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#c9d0ee">produtos Nexora</text></g><g transform="translate(240,28)">
 <rect width="190" height="114" rx="16" fill="#0a0720" stroke="#22ff88" stroke-opacity=".5"/>
 <rect class="bar" x="20" y="96" width="150" height="4" rx="2" fill="#22ff88" style="animation-delay:0.25s"/>
-<text class="num" x="20" y="58" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;animation-delay:0.25s" font-size="40" font-weight="800" fill="#22ff88">4</text>
+<text class="num" x="20" y="58" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;animation-delay:0.25s" font-size="40" font-weight="800" fill="#22ff88">5</text>
 <text x="20" y="82" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#c9d0ee">cases de sucesso</text></g><g transform="translate(450,28)">
 <rect width="190" height="114" rx="16" fill="#0a0720" stroke="#ff2bd6" stroke-opacity=".5"/>
 <rect class="bar" x="20" y="96" width="150" height="4" rx="2" fill="#ff2bd6" style="animation-delay:0.5s"/>
