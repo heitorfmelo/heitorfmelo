@@ -130,12 +130,12 @@ Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/apl
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
-### 🛠️ Stack
+### 🛠️ Tecnologias que eu domino
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,flask,mysql,sqlite,js,html,css,bootstrap,flutter,dart,firebase,docker,linux,nginx,git,gcp&theme=dark&perline=8" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=py,flask,mysql,postgres,sqlite,js,html,css,bootstrap,threejs,flutter,dart,firebase,docker,linux,nginx,git,github,githubactions,vscode,gcp&theme=dark&perline=11" alt="Stack">
   <br><br>
-  <code>SQLAlchemy</code> • <code>Alembic</code> • <code>Chart.js</code> • <code>FullCalendar</code> • <code>Gunicorn</code> • <code>NF-e / XML</code> • <code>PWA</code> • <code>Google Apps Script</code> • <code>GLPI</code>
+  <img src="./assets/stack.svg" alt="Tecnologias por área: back-end, front-end, mobile, banco de dados, infra, integrações, relatórios, qualidade e segurança" width="100%">
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
