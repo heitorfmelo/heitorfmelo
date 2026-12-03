@@ -83,6 +83,16 @@ Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo 
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/nexora-agenda#-case-de-sucesso--tv-atalaia"><img src="./assets/cards/escalas.svg" alt="Escalas e Gravações · TV Atalaia" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/nexora-agenda#-case-de-sucesso--tv-atalaia"><b>👉 Ver case das Escalas e Gravações</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/sistema-cantina#-case-de-sucesso--tv-atalaia"><img src="./assets/cards/refeitoriotv.svg" alt="Refeitório · TV Atalaia" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/sistema-cantina#-case-de-sucesso--tv-atalaia"><b>👉 Ver case do Refeitório</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 <a href="https://github.com/heitorfmelo/memorandos-workspace"><img src="./assets/cards/memorandos.svg" alt="Fluxo de Memorandos" width="100%"></a><br>
 <a href="https://github.com/heitorfmelo/memorandos-workspace"><b>👉 Ver case dos Memorandos</b></a>
 </td>
