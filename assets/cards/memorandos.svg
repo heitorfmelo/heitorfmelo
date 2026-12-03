@@ -18,11 +18,11 @@
 </g>
 <rect x="1.5" y="1.5" width="437" height="233" rx="18" fill="none" stroke="url(#bd)" stroke-width="2"/>
 <g class="fl"><g transform="translate(382,62)"><polygon points="0,-22 19.1,-11.0 0,0 -19.1,-11.0" fill="#4ade80"/><polygon points="-19.1,-11.0 0,0 0,22 -19.1,11.0" fill="#216339"/><polygon points="19.1,-11.0 0,0 0,22 19.1,11.0" fill="#143e23"/></g><g transform="translate(348,80)"><polygon points="0,-13 11.3,-6.5 0,0 -11.3,-6.5" fill="#3bb166"/><polygon points="-11.3,-6.5 0,0 0,13 -11.3,6.5" fill="#1c5430"/><polygon points="11.3,-6.5 0,0 0,13 11.3,6.5" fill="#10301c"/></g></g>
-<text x="28" y="44" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="2" fill="#4ade80">CASE · GOOGLE WORKSPACE</text>
+<text x="28" y="44" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="2" fill="#4ade80">CASE · TV ATALAIA</text>
 <text x="28" y="80" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="800" fill="#ffffff">Fluxo de Memorandos</text>
 <rect x="28" y="94" width="141" height="22" rx="11" fill="#4ade80" fill-opacity=".1" stroke="#4ade80" stroke-opacity=".45"/>
 <circle class="pu" cx="40" cy="105" r="3.5" fill="#4ade80"/>
 <text x="50" y="109.5" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#4ade80">case de sucesso</text>
 <text x="28" y="142" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c9d0ee"><tspan fill="#4ade80">▹ </tspan>Memorando numerado com um clique</text><text x="28" y="166" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c9d0ee"><tspan fill="#4ade80">▹ </tspan>Aprovação por etapas com e-mail</text><text x="28" y="190" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c9d0ee"><tspan fill="#4ade80">▹ </tspan>PDF arquivado no Drive e registro</text>
-<g class="ar"><text x="412" y="216" text-anchor="end" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" fill="#4ade80">ver case →</text></g>
+<g class="ar"><text x="412" y="216" text-anchor="end" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" fill="#4ade80">case de sucesso</text></g>
 </svg>
