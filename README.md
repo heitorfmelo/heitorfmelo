@@ -41,6 +41,7 @@ Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo 
   <a href="https://github.com/heitorfmelo/gsi-refeicoes"><img src="./assets/cards/gsi.svg" alt="GSI Refeições" width="49%"></a>
   <a href="https://github.com/heitorfmelo/memorandos-workspace"><img src="./assets/cards/memorandos.svg" alt="Fluxo de Memorandos" width="49%"></a>
   <a href="https://github.com/heitorfmelo/glpi-notificacoes"><img src="./assets/cards/glpi.svg" alt="E-mails do GLPI" width="49%"></a>
+  <a href="https://heitorfmelo.github.io/#atalaia"><img src="./assets/cards/atalaia.svg" alt="App Rádio Atalaia" width="49%"></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
@@ -55,13 +56,12 @@ Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
-### 🌃 Atividade em 3D
+### 🌃 Em números
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Contribuições em 3D" width="100%">
-  <br>
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=heitorfmelo&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true&locale=pt-br&hide_border=true&bg_color=0a0720" alt="Estatísticas">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=heitorfmelo&layout=compact&custom_title=Linguagens&theme=synthwave&hide_border=true&bg_color=0a0720" alt="Linguagens">
+  <br><br>
+  <img src="./assets/stats.svg" alt="Números da Nexora Team" width="100%">
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
