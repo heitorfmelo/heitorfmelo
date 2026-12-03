@@ -130,6 +130,14 @@ Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/apl
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
+### 🧭 Trajetória
+
+<div align="center">
+  <img src="./assets/timeline.svg" alt="Trajetória: Nexora Team, GSI Alimentação, TV Atalaia, NETIZ e UNIT" width="100%">
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
+
 ### 🛠️ Tecnologias que eu domino
 
 <div align="center">
