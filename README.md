@@ -133,7 +133,7 @@ Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/apl
 ### 🛠️ Tecnologias que eu domino
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,flask,mysql,postgres,sqlite,js,html,css,bootstrap,threejs,flutter,dart,firebase,docker,linux,nginx,git,github,githubactions,vscode,gcp&theme=dark&perline=11" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=py,flask,mysql,postgres,sqlite,js,html,css,bootstrap,threejs,flutter,dart,androidstudio,firebase,docker,linux,nginx,git,github,githubactions,vscode,gcp&theme=dark&perline=11" alt="Stack">
   <br><br>
   <img src="./assets/stack.svg" alt="Tecnologias por área: back-end, front-end, mobile, banco de dados, infra, integrações, relatórios, qualidade e segurança" width="100%">
 </div>
