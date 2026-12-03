@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="60" viewBox="0 0 193 60">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="sh" x="-20%" y="-30%" width="140%" height="190%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#8b5cf6" flood-opacity=".45"/></filter>
+<clipPath id="c"><rect x="4" y="2" width="185" height="46" rx="23.0"/></clipPath></defs>
+<style>.sw{animation:s 3.6s ease-in-out infinite}@keyframes s{0%{transform:translateX(-120px)}55%,100%{transform:translateX(233px)}}
+.ic{animation:b 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes b{50%{transform:scale(1.15)}}</style>
+<rect x="4" y="2" width="185" height="46" rx="23.0" fill="url(#g)" filter="url(#sh)"/>
+<g clip-path="url(#c)"><rect class="sw" x="0" y="0" width="70" height="50" fill="url(#s)" transform="skewX(-20)"/></g>
+<g transform="translate(30,25.0)"><g class="ic"><circle r="10" fill="none" stroke="#ffffff" stroke-width="2"/><ellipse rx="4.5" ry="10" fill="none" stroke="#ffffff" stroke-width="1.8"/><line x1="-10" x2="10" stroke="#ffffff" stroke-width="1.8"/></g></g>
+<text x="52" y="30.5" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">Portfólio 3D</text>
+</svg>
