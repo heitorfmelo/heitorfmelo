@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470">
+<defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient></defs>
+<style>.it{opacity:0;animation:in .6s ease-out forwards}@keyframes in{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.run{stroke-dasharray:470;stroke-dashoffset:470;animation:dr 2s ease-out forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.pu{animation:pu 1.8s ease-in-out infinite}@keyframes pu{50%{opacity:.25}}</style>
+<rect x="1" y="1" width="878" height="468" rx="18" fill="#0a0720" stroke="#8b5cf6" stroke-opacity=".35"/>
+<line x1="70" y1="40" x2="70" y2="430" stroke="#8b5cf6" stroke-opacity=".35" stroke-width="2"/><line class="run" x1="70" y1="40" x2="70" y2="430" stroke="url(#gr)" stroke-width="3"/><g class="it" style="animation-delay:0.00s">
+<circle cx="70" cy="58" r="9" fill="#0a0720" stroke="#00e5ff" stroke-width="3"/><circle class="pu" cx="70" cy="58" r="4" fill="#00e5ff" style="animation-delay:0.0s"/>
+<text x="100" y="54" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="1" fill="#00e5ff">2024 · HOJE</text>
+<text x="100" y="78" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="800" fill="#ffffff">Nexora Team</text>
+<text x="226" y="78" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#00e5ff">Autônomo · produtos próprios</text>
+<text x="100" y="100" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9d0ee">Estoque, Refeitório, Agenda, Studio, Rádio e Licenças</text></g><g class="it" style="animation-delay:0.18s">
+<circle cx="70" cy="144" r="9" fill="#0a0720" stroke="#38bdf8" stroke-width="3"/><circle class="pu" cx="70" cy="144" r="4" fill="#38bdf8" style="animation-delay:0.3s"/>
+<text x="100" y="140" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="1" fill="#38bdf8">HOJE</text>
+<text x="100" y="164" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="800" fill="#ffffff">GSI Alimentação</text>
+<text x="268" y="164" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#38bdf8">Desenvolvedor do app e do site</text>
+<text x="100" y="186" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9d0ee">App da operação (pedidos, rotas, NF-e) e gsialimentacao.com</text></g><g class="it" style="animation-delay:0.36s">
+<circle cx="70" cy="230" r="9" fill="#0a0720" stroke="#f87171" stroke-width="3"/><circle class="pu" cx="70" cy="230" r="4" fill="#f87171" style="animation-delay:0.6s"/>
+<text x="100" y="226" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="1" fill="#f87171">2025</text>
+<text x="100" y="250" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="800" fill="#ffffff">TV Atalaia (Record TV)</text>
+<text x="341" y="250" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#f87171">Dev full stack e infraestrutura</text>
+<text x="100" y="272" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9d0ee">Refeitório, escalas, app de rádio, memorandos, GLPI, Zabbix e Grafana</text></g><g class="it" style="animation-delay:0.54s">
+<circle cx="70" cy="316" r="9" fill="#0a0720" stroke="#a78bfa" stroke-width="3"/><circle class="pu" cx="70" cy="316" r="4" fill="#a78bfa" style="animation-delay:0.9s"/>
+<text x="100" y="312" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="1" fill="#a78bfa">ANTES</text>
+<text x="100" y="336" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="800" fill="#ffffff">NETIZ</text>
+<text x="164" y="336" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#a78bfa">Suporte técnico e redes N1/N2</text>
+<text x="100" y="358" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9d0ee">Redes Huawei, equipes de campo, estoque de equipamentos e SLA</text></g><g class="it" style="animation-delay:0.72s">
+<circle cx="70" cy="402" r="9" fill="#0a0720" stroke="#22ff88" stroke-width="3"/><circle class="pu" cx="70" cy="402" r="4" fill="#22ff88" style="animation-delay:1.2s"/>
+<text x="100" y="398" style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="1" fill="#22ff88">2025</text>
+<text x="100" y="422" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="800" fill="#ffffff">UNIT</text>
+<text x="154" y="422" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#22ff88">Bacharel em Sistemas de Informação</text>
+<text x="100" y="444" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c9d0ee">Universidade Tiradentes · Aracaju/SE</text></g></svg>
