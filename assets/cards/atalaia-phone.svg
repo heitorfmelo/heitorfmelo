@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="540" viewBox="0 0 300 540">
+<defs>
+<linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a0d12"/><stop offset=".75" stop-color="#120814"/></linearGradient>
+<linearGradient id="cv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f87171" stop-opacity=".45"/><stop offset="1" stop-color="#f87171" stop-opacity="0"/></radialGradient>
+<clipPath id="cl"><rect x="64" y="44" width="172" height="452" rx="26"/></clipPath>
+</defs>
+<style>
+.ph{transform-box:fill-box;transform-origin:center;animation:sw 7s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:scaleX(.86) skewY(-6deg)}50%{transform:scaleX(.86) skewY(6deg)}}
+.cv{transform-box:fill-box;transform-origin:center;animation:rt 10s linear infinite}@keyframes rt{to{transform:rotate(360deg)}}
+.eq{transform-box:fill-box;transform-origin:bottom;animation:eq .9s ease-in-out infinite}@keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.pl{transform-box:fill-box;transform-origin:center;animation:pl 1.8s ease-in-out infinite}@keyframes pl{50%{transform:scale(1.08)}}
+.lv{animation:lv 1.4s steps(1) infinite}@keyframes lv{50%{opacity:.3}}
+.sh{animation:sh 5s ease-in-out infinite}@keyframes sh{0%{transform:translateX(-200px)}60%,100%{transform:translateX(260px)}}
+.t{font-family:'Segoe UI',Ubuntu,Arial,sans-serif}.m{font-family:Consolas,Menlo,monospace}
+</style>
+<ellipse cx="150" cy="520" rx="110" ry="12" fill="#f87171" opacity=".25"/>
+<circle cx="150" cy="260" r="150" fill="url(#gl)"/>
+<g class="ph">
+<rect x="56" y="34" width="188" height="472" rx="34" fill="#0b0b14" stroke="#3a3656" stroke-width="3"/>
+<rect x="64" y="44" width="172" height="452" rx="26" fill="url(#sc)"/>
+<g clip-path="url(#cl)">
+<rect x="122" y="50" width="56" height="14" rx="7" fill="#000"/>
+<circle class="lv" cx="118" cy="92" r="4" fill="#f87171"/>
+<text x="128" y="96" class="m" font-size="11" fill="#fca5a5" letter-spacing="2">AO VIVO</text>
+<g class="cv"><rect x="90" y="118" width="120" height="120" rx="20" fill="url(#cv)"/></g>
+<rect x="100" y="128" width="100" height="100" rx="16" fill="#1a0b16"/>
+<g transform="translate(150,178)"><rect x="-26" y="-16" width="52" height="34" rx="6" fill="#f87171"/><circle cx="-10" cy="1" r="9" fill="#1a0b16"/><circle cx="-10" cy="1" r="4" fill="#f87171"/><rect x="5" y="-8" width="15" height="4" rx="2" fill="#1a0b16"/><rect x="5" y="0" width="15" height="4" rx="2" fill="#1a0b16"/><line x1="-14" y1="-16" x2="12" y2="-30" stroke="#f87171" stroke-width="3" stroke-linecap="round"/></g>
+<text x="150" y="276" text-anchor="middle" class="t" font-size="16" font-weight="700" fill="#fff">Tocando agora</text>
+<text x="150" y="296" text-anchor="middle" class="t" font-size="11" fill="#d6b4b4">música e artista em tempo real</text>
+<rect x="88" y="318" width="124" height="4" rx="2" fill="#ffffff" opacity=".15"/>
+<rect x="88" y="318" width="70" height="4" rx="2" fill="#f87171"/>
+<rect class="eq" x="112" y="372" width="8" height="26" rx="4" fill="#f87171" style="animation-delay:0.00s"/><rect class="eq" x="125" y="372" width="8" height="26" rx="4" fill="#f87171" style="animation-delay:0.13s"/><rect class="eq" x="138" y="372" width="8" height="26" rx="4" fill="#f87171" style="animation-delay:0.26s"/><rect class="eq" x="151" y="372" width="8" height="26" rx="4" fill="#f87171" style="animation-delay:0.39s"/><rect class="eq" x="164" y="372" width="8" height="26" rx="4" fill="#f87171" style="animation-delay:0.52s"/><rect class="eq" x="177" y="372" width="8" height="26" rx="4" fill="#f87171" style="animation-delay:0.65s"/>
+<g class="pl"><circle cx="150" cy="440" r="26" fill="#f87171"/><rect x="141" y="428" width="6" height="24" rx="2" fill="#1a0b16"/><rect x="153" y="428" width="6" height="24" rx="2" fill="#1a0b16"/></g>
+<polygon points="102,440 114,432 114,448" fill="#fca5a5"/><rect x="98" y="432" width="3" height="16" fill="#fca5a5"/>
+<polygon points="198,440 186,432 186,448" fill="#fca5a5"/><rect x="199" y="432" width="3" height="16" fill="#fca5a5"/>
+<rect class="sh" x="0" y="44" width="60" height="452" fill="#fff" opacity=".07" transform="skewX(-15)"/>
+</g></g>
+</svg>

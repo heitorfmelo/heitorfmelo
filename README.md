@@ -12,6 +12,15 @@
 
 </div>
 
+<p align="center"><b>
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora.">💬 WhatsApp</a> ·
+<a href="https://heitorfmelo.github.io">🌐 Portfólio 3D</a> ·
+<a href="mailto:heitormello260@gmail.com">✉️ E-mail</a> ·
+<a href="https://www.linkedin.com/in/heitor-freitas-melo-648511229">💼 LinkedIn</a> ·
+<a href="https://www.instagram.com/_heitor77/">📸 Instagram</a>
+</b></p>
+
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
 ### ⚡ Quem sou
@@ -24,25 +33,90 @@ Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo 
 
 ### 🧊 Produtos Nexora
 
-<p align="center">
-  <a href="https://github.com/heitorfmelo/sistema-estoque"><img src="./assets/cards/estoque.svg" alt="Nexora Estoque" width="49%"></a>
-  <a href="https://github.com/heitorfmelo/sistema-cantina"><img src="./assets/cards/refeitorio.svg" alt="Nexora Refeitório" width="49%"></a>
-  <a href="https://github.com/heitorfmelo/nexora-agenda"><img src="./assets/cards/agenda.svg" alt="Nexora Agenda" width="49%"></a>
-  <a href="https://github.com/heitorfmelo/nexora-studio"><img src="./assets/cards/studio.svg" alt="Nexora Studio" width="49%"></a>
-  <a href="https://github.com/heitorfmelo/aplicativo-radio"><img src="./assets/cards/radio.svg" alt="Nexora Rádio" width="49%"></a>
-  <a href="https://github.com/heitorfmelo/nexora-licencas"><img src="./assets/cards/licencas.svg" alt="Nexora Licenças" width="49%"></a>
-</p>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/sistema-estoque"><img src="./assets/cards/estoque.svg" alt="Nexora Estoque" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/sistema-estoque"><b>👉 Ver vitrine do Nexora Estoque</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/sistema-cantina"><img src="./assets/cards/refeitorio.svg" alt="Nexora Refeitório" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/sistema-cantina"><b>👉 Ver vitrine do Nexora Refeitório</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/nexora-agenda"><img src="./assets/cards/agenda.svg" alt="Nexora Agenda" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/nexora-agenda"><b>👉 Ver vitrine do Nexora Agenda</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/nexora-studio"><img src="./assets/cards/studio.svg" alt="Nexora Studio" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/nexora-studio"><b>👉 Ver vitrine do Nexora Studio</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/aplicativo-radio"><img src="./assets/cards/radio.svg" alt="Nexora Rádio" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/aplicativo-radio"><b>👉 Ver vitrine do Nexora Rádio</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/nexora-licencas"><img src="./assets/cards/licencas.svg" alt="Nexora Licenças" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/nexora-licencas"><b>👉 Ver vitrine do Nexora Licenças</b></a>
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
 ### 🏆 Cases de sucesso
 
-<p align="center">
-  <a href="https://github.com/heitorfmelo/gsi-refeicoes"><img src="./assets/cards/gsi.svg" alt="GSI Refeições" width="49%"></a>
-  <a href="https://github.com/heitorfmelo/memorandos-workspace"><img src="./assets/cards/memorandos.svg" alt="Fluxo de Memorandos" width="49%"></a>
-  <a href="https://github.com/heitorfmelo/glpi-notificacoes"><img src="./assets/cards/glpi.svg" alt="E-mails do GLPI" width="49%"></a>
-  <a href="https://heitorfmelo.github.io/#atalaia"><img src="./assets/cards/atalaia.svg" alt="App Rádio Atalaia" width="49%"></a>
-</p>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/gsi-refeicoes"><img src="./assets/cards/gsi.svg" alt="GSI Refeições · App" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/gsi-refeicoes"><b>👉 Ver case do app da GSI</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://gsialimentacao.com"><img src="./assets/cards/gsisite.svg" alt="Site GSI Alimentação" width="100%"></a><br>
+<a href="https://gsialimentacao.com"><b>👉 Abrir o site gsialimentacao.com</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/memorandos-workspace"><img src="./assets/cards/memorandos.svg" alt="Fluxo de Memorandos" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/memorandos-workspace"><b>👉 Ver case dos Memorandos</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/heitorfmelo/glpi-notificacoes"><img src="./assets/cards/glpi.svg" alt="E-mails do GLPI" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/glpi-notificacoes"><b>👉 Ver case do GLPI</b></a>
+</td>
+</tr>
+</table>
+
+#### 📻 App Rádio Atalaia · publicado nas lojas
+
+<table>
+<tr>
+<td width="38%" align="center"><img src="./assets/cards/atalaia-phone.svg" alt="App Rádio Atalaia" width="100%"></td>
+<td valign="middle">
+
+Aplicativo oficial das rádios da **Rede Atalaia** (Aracaju/SE), que desenvolvi na TV Atalaia. Está na **Google Play** e na **App Store**, em uso pelos ouvintes até hoje.
+
+- ▶️ Toca com a tela bloqueada e nos controles do celular
+- 📡 Várias rádios do grupo num app só
+- 🎵 Mostra a música tocando agora, com a capa
+- 🔁 Troca o link da transmissão sem atualizar o app
+- 📞 Pausa sozinho quando chega uma ligação
+- 📊 Métricas reais de audiência
+
+`Flutter` `Dart` `Firebase` `Just Audio`
+
+**👉 [Ver o case no portfólio 3D](https://heitorfmelo.github.io/#atalaia)**<br>
+Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/aplicativo-radio)**.
+
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
@@ -74,6 +148,8 @@ Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo 
 
 <a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20sistema."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="./assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
+
+**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20sistema.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io)**
 
 <sub>Os repositórios dos produtos são vitrines: o código-fonte fica em ambiente privado.</sub>
 
