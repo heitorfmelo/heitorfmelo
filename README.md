@@ -7,7 +7,7 @@
 <a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="./assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
 <a href="mailto:heitormello260@gmail.com"><img src="./assets/btn/email.svg" alt="E-mail" height="56"></a>
-<a href="https://www.linkedin.com/in/heitor-freitas-melo-648511229"><img src="./assets/btn/linkedin.svg" alt="LinkedIn" height="56"></a>
+<a href="https://www.linkedin.com/in/heitorfmelo"><img src="./assets/btn/linkedin.svg" alt="LinkedIn" height="56"></a>
 <a href="https://www.instagram.com/_heitor77/"><img src="./assets/btn/instagram.svg" alt="Instagram" height="56"></a>
 
 </div>
@@ -16,7 +16,7 @@
 <a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora.">💬 WhatsApp</a> ·
 <a href="https://heitorfmelo.github.io">🌐 Portfólio 3D</a> ·
 <a href="mailto:heitormello260@gmail.com">✉️ E-mail</a> ·
-<a href="https://www.linkedin.com/in/heitor-freitas-melo-648511229">💼 LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/heitorfmelo">💼 LinkedIn</a> ·
 <a href="https://www.instagram.com/_heitor77/">📸 Instagram</a>
 </b></p>
 
