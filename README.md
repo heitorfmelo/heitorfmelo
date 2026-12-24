@@ -131,6 +131,23 @@ Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/apl
 </tr>
 </table>
 
+#### 🏗️ Motor de vídeos comerciais com 3D · aprovado pelo cliente
+
+<img src="./assets/cards/motor-videos.jpg" alt="Prédio em 3D montando sobre a filmagem do drone e planta do apartamento em 3D" width="100%">
+
+Motor próprio que monta vídeos verticais de lançamento imobiliário a partir do book do empreendimento e das tomadas de drone. O primeiro vídeo, de um lançamento residencial em São Paulo, foi **aprovado pelo cliente**.
+
+- 🎯 Rastreia a câmera do drone quadro a quadro e calibra pelos cantos do lote, para o prédio 3D ficar fixo no terreno
+- 🏢 Prédio fiel às medidas do book, montado pavimento por pavimento
+- 📐 Da maquete para a planta do apartamento em 3D, com os cômodos nomeados
+- 🗺️ Mapa do entorno por categoria, com nome e tempo de cada ponto
+- 🎙️ Narração, legenda palavra por palavra, trilha própria e renderização em 1080×1920
+- 🔁 Serve também para construtoras, loteamentos, hotéis, eventos e acompanhamento de obras
+
+`Three.js` `WebGL` `ffmpeg` `Whisper` `Depth Anything` `Real-ESRGAN`
+
+**👉 [Ver o case no portfólio](https://heitorfmelo.github.io/portfolio/#cases)**
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
 ### 🧭 Trajetória
