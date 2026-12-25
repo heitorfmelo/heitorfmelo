@@ -160,7 +160,7 @@ Vídeo de lançamento de **61 s** feito a partir do **book do empreendimento** (
 
 #### 🎤 Agenda animada · modelo aprovado
 
-<a href="https://github.com/heitorfmelo/agenda-animada"><img src="./assets/cards/agenda-roteiro.svg" alt="Roteiro da agenda animada: apresentação, mergulho pela lente no drop, lista com marcador, volta rebobinando e segunda passada" width="100%"></a>
+<a href="https://github.com/heitorfmelo/agenda-animada"><img src="./assets/cards/agenda-animada.jpg" alt="Agenda animada: capa pronta, mergulho pela lente dos óculos e lista de shows com marcador" width="100%"></a>
 
 Flyer de shows em vídeo vertical para cantores, DJs, bandas e casas de show. O modelo do cartaz de papel com a jaqueta rabiscada foi **aprovado como base das próximas agendas**, e já há artistas interessados.
 
