@@ -34,6 +34,8 @@ Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo 
 
 Os cinco sistemas web da Nexora são em **TypeScript**, com **Next.js, React, NestJS e PostgreSQL**: 5.446 testes automatizados, 129 tentativas de ataque barradas e 600 pessoas usando ao mesmo tempo com o banco cheio, sem erro. Se algo falhar, a tela de **Diagnóstico** mostra o que foi.
 
+Também faço **vídeos para corretores e imobiliárias** (um deles já em uso por uma empresa de São Paulo) e **agendas de shows animadas** para artistas. [Ver os cases de vídeo](#-edição-de-vídeo-e-motion--também-faço-para-você).
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
 ### 🧊 Produtos Nexora
@@ -133,22 +135,44 @@ Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/apl
 </tr>
 </table>
 
-#### 🏗️ Motor de vídeos comerciais com 3D · aprovado pelo cliente
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
-<img src="./assets/cards/motor-videos.jpg" alt="Prédio em 3D montando sobre a filmagem do drone e planta do apartamento em 3D" width="100%">
+### 🎬 Edição de vídeo e motion · também faço para você
 
-Motor próprio que monta vídeos verticais de lançamento imobiliário a partir do book do empreendimento e das tomadas de drone. O primeiro vídeo, de um lançamento residencial em São Paulo, foi **aprovado pelo cliente**.
+Além dos sistemas, faço **vídeos para corretores, imobiliárias e construtoras** e **agendas de shows animadas** para artistas. Cada vídeo sai de um motor próprio, com os arquivos do cliente e revisão até a aprovação.
 
-- 🎯 Rastreia a câmera do drone quadro a quadro e calibra pelos cantos do lote, para o prédio 3D ficar fixo no terreno
-- 🏢 Prédio fiel às medidas do book, montado pavimento por pavimento
-- 📐 Da maquete para a planta do apartamento em 3D, com os cômodos nomeados
-- 🗺️ Mapa do entorno por categoria, com nome e tempo de cada ponto
-- 🎙️ Narração, legenda palavra por palavra, trilha própria e renderização em 1080×1920
-- 🔁 Serve também para construtoras, loteamentos, hotéis, eventos e acompanhamento de obras
+#### 🏢 Vídeos imobiliários · em uso por uma empresa de São Paulo
 
-`Three.js` `WebGL` `ffmpeg` `Whisper` `Depth Anything` `Real-ESRGAN`
+<a href="./videos-imobiliarios"><img src="./assets/cards/motor-videos.jpg" alt="Prédio em 3D montando sobre a filmagem do drone e planta do apartamento em 3D" width="100%"></a>
 
-**👉 [Ver o case no portfólio](https://heitorfmelo.github.io/portfolio/#cases)**
+Vídeo de lançamento de **61 s** feito a partir do **book do empreendimento** (perspectivas, implantação, plantas, mapa e FAQ de medidas), das **tomadas de drone** e da **gravação da corretora no celular**. Aprovado pelo cliente depois de 8 versões revisadas e hoje **em uso por uma empresa de São Paulo**.
+
+- 🎯 Câmera do drone rastreada quadro a quadro, calibrada pelos cantos do lote e pela altura de uma torre vizinha
+- 🏢 Prédio gerado por código no Blender, fiel às medidas do book, montando pavimento por pavimento sobre o terreno filmado
+- 📐 A câmera entra na maquete, os pavimentos sobem e aparece a planta do apartamento em 3D, com os cômodos nomeados
+- 🗺️ Mapa do entorno por categoria, cada ponto com nome e tempo de carro
+- 🗣️ Corretora recortada quadro a quadro, com as palavras grandes passando atrás dela
+- 🎙️ Cortes no silêncio medido da voz, efeitos baixos e variados, volume no padrão das redes e duas versões (com e sem trilha)
+
+`Blender (Python)` `Cycles` `OpenCV` `NumPy` `FFmpeg` `Whisper`
+
+**👉 [Ver o case completo, com os arquivos usados e os formatos que eu faço](./videos-imobiliarios)**
+
+#### 🎤 Agenda animada · modelo aprovado
+
+<a href="./agenda-animada"><img src="./agenda-animada/docs/roteiro.svg" alt="Roteiro da agenda animada: apresentação, mergulho pela lente no drop, lista com marcador, volta rebobinando e segunda passada" width="100%"></a>
+
+Flyer de shows em vídeo vertical para cantores, DJs, bandas e casas de show. O modelo do cartaz de papel com a jaqueta rabiscada foi **aprovado como base das próximas agendas**, e já há artistas interessados.
+
+- 🖼️ Quadro 0 é a capa pronta, para virar a miniatura no feed
+- 🕶️ Entrada pela lente dos óculos do artista no exato momento do drop, medido no grave da música com precisão de 10 ms
+- 🖍️ Desenhos nascendo na jaqueta, marcador passando por todos os shows e o vídeo inteiro repetindo duas vezes, com a música sem corte
+- ⏪ Volta rebobinando o mesmo filme de trás para a frente, sem pular nem travar
+- ⚙️ Render próprio em C com OpenMP: câmera 2,5D sobre a foto, borrão de movimento e tremor de tela
+
+`C` `OpenMP` `Python` `NumPy` `Three.js` `FFmpeg`
+
+**👉 [Ver o case completo, com o roteiro e os arquivos usados](./agenda-animada)**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
