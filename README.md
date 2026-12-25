@@ -4,7 +4,7 @@
 
 <a href="https://heitorfmelo.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&lines=Sistemas+que+tiram+a+sua+empresa+do+papel.;Estoque+%E2%80%A2+Refeit%C3%B3rio+%E2%80%A2+Agenda+%E2%80%A2+Studio+%E2%80%A2+R%C3%A1dio;Do+banco+de+dados+%C3%A0+tela+do+celular.;Feito+em+Aracaju%2FSE+%F0%9F%8C%8A" alt="Digitando"></a>
 
-<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="./assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
 <a href="mailto:heitormello260@gmail.com"><img src="./assets/btn/email.svg" alt="E-mail" height="56"></a>
 <a href="https://www.linkedin.com/in/heitorfmelo"><img src="./assets/btn/linkedin.svg" alt="LinkedIn" height="56"></a>
@@ -13,7 +13,7 @@
 </div>
 
 <p align="center"><b>
-<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora.">💬 WhatsApp</a> ·
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora.">💬 WhatsApp</a> ·
 <a href="https://heitorfmelo.github.io">🌐 Portfólio 3D</a> ·
 <a href="mailto:heitormello260@gmail.com">✉️ E-mail</a> ·
 <a href="https://www.linkedin.com/in/heitorfmelo">💼 LinkedIn</a> ·
@@ -210,10 +210,10 @@ Flyer de shows em vídeo vertical para cantores, DJs, bandas e casas de show. O 
 
 **Me chama e me conta.** Te mostro funcionando, com dados parecidos com os seus.
 
-<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20sistema."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar%20sobre%20um%20sistema%20para%20a%20minha%20empresa."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="./assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
 
-**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20sistema.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io)**
+**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar%20sobre%20um%20sistema%20para%20a%20minha%20empresa.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io)**
 
 <sub>Os repositórios dos produtos são vitrines: o código-fonte fica em ambiente privado.</sub>
 
