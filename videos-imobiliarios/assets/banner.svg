@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05030f"/><stop offset=".6" stop-color="#0d0830"/><stop offset="1" stop-color="#1a0f4a"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+<radialGradient id="glow" cx=".76" cy=".52" r=".42"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1200" height="380" rx="22"/></clipPath>
+</defs>
+<style>
+.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.scan{animation:sc 6s linear infinite}@keyframes sc{0%{transform:translateY(-40px)}100%{transform:translateY(420px)}}
+.pul{animation:pu 1.6s ease-in-out infinite}@keyframes pu{50%{opacity:.25}}
+.sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+.lote{stroke-dasharray:10 8;animation:an 1.2s linear infinite}@keyframes an{to{stroke-dashoffset:-36}}
+.a0{opacity:0;animation:s0 6.0s ease-out infinite}@keyframes s0{0%,0.0%{opacity:0;transform:translateY(-26px)}5.8%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a1{opacity:0;animation:s1 6.0s ease-out infinite}@keyframes s1{0%,4.7%{opacity:0;transform:translateY(-26px)}10.5%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a2{opacity:0;animation:s2 6.0s ease-out infinite}@keyframes s2{0%,9.3%{opacity:0;transform:translateY(-26px)}15.2%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a3{opacity:0;animation:s3 6.0s ease-out infinite}@keyframes s3{0%,14.0%{opacity:0;transform:translateY(-26px)}19.8%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a4{opacity:0;animation:s4 6.0s ease-out infinite}@keyframes s4{0%,18.7%{opacity:0;transform:translateY(-26px)}24.5%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a5{opacity:0;animation:s5 6.0s ease-out infinite}@keyframes s5{0%,23.3%{opacity:0;transform:translateY(-26px)}29.2%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a6{opacity:0;animation:s6 6.0s ease-out infinite}@keyframes s6{0%,28.0%{opacity:0;transform:translateY(-26px)}33.8%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a7{opacity:0;animation:s7 6.0s ease-out infinite}@keyframes s7{0%,32.7%{opacity:0;transform:translateY(-26px)}38.5%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a8{opacity:0;animation:s8 6.0s ease-out infinite}@keyframes s8{0%,37.3%{opacity:0;transform:translateY(-26px)}43.2%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a9{opacity:0;animation:s9 6.0s ease-out infinite}@keyframes s9{0%,42.0%{opacity:0;transform:translateY(-26px)}47.8%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a10{opacity:0;animation:s10 6.0s ease-out infinite}@keyframes s10{0%,46.7%{opacity:0;transform:translateY(-26px)}52.5%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.a11{opacity:0;animation:s11 6.0s ease-out infinite}@keyframes s11{0%,51.3%{opacity:0;transform:translateY(-26px)}57.2%,92%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="380" fill="url(#bg)"/><rect width="1200" height="380" fill="url(#glow)"/>
+<g transform="translate(860,300)">
+<polygon class="lote" points="-190,0 0,-70 200,0 10,78" fill="#ff8a3d" fill-opacity=".10" stroke="#ff8a3d" stroke-width="3"/>
+<g class="a0"><polygon points="-95,-2 0,-37 95,-2 0,33" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-2 0,33 0,48 -95,13" fill="#7d8bd6"/><polygon points="0,33 95,-2 95,13 0,48" fill="#5563b0"/></g>
+<g class="a1"><polygon points="-95,-17 0,-52 95,-17 0,18" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-17 0,18 0,33 -95,-2" fill="#7d8bd6"/><polygon points="0,18 95,-17 95,-2 0,33" fill="#5563b0"/></g>
+<g class="a2"><polygon points="-95,-32 0,-67 95,-32 0,3" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-32 0,3 0,18 -95,-17" fill="#7d8bd6"/><polygon points="0,3 95,-32 95,-17 0,18" fill="#5563b0"/></g>
+<g class="a3"><polygon points="-95,-47 0,-82 95,-47 0,-12" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-47 0,-12 0,3 -95,-32" fill="#7d8bd6"/><polygon points="0,-12 95,-47 95,-32 0,3" fill="#5563b0"/></g>
+<g class="a4"><polygon points="-95,-62 0,-97 95,-62 0,-27" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-62 0,-27 0,-12 -95,-47" fill="#7d8bd6"/><polygon points="0,-27 95,-62 95,-47 0,-12" fill="#5563b0"/></g>
+<g class="a5"><polygon points="-95,-77 0,-112 95,-77 0,-42" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-77 0,-42 0,-27 -95,-62" fill="#7d8bd6"/><polygon points="0,-42 95,-77 95,-62 0,-27" fill="#5563b0"/></g>
+<g class="a6"><polygon points="-95,-92 0,-127 95,-92 0,-57" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-92 0,-57 0,-42 -95,-77" fill="#7d8bd6"/><polygon points="0,-57 95,-92 95,-77 0,-42" fill="#5563b0"/></g>
+<g class="a7"><polygon points="-95,-107 0,-142 95,-107 0,-72" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-107 0,-72 0,-57 -95,-92" fill="#7d8bd6"/><polygon points="0,-72 95,-107 95,-92 0,-57" fill="#5563b0"/></g>
+<g class="a8"><polygon points="-95,-122 0,-157 95,-122 0,-87" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-122 0,-87 0,-72 -95,-107" fill="#7d8bd6"/><polygon points="0,-87 95,-122 95,-107 0,-72" fill="#5563b0"/></g>
+<g class="a9"><polygon points="-95,-137 0,-172 95,-137 0,-102" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-137 0,-102 0,-87 -95,-122" fill="#7d8bd6"/><polygon points="0,-102 95,-137 95,-122 0,-87" fill="#5563b0"/></g>
+<g class="a10"><polygon points="-95,-152 0,-187 95,-152 0,-117" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-152 0,-117 0,-102 -95,-137" fill="#7d8bd6"/><polygon points="0,-117 95,-152 95,-137 0,-102" fill="#5563b0"/></g>
+<g class="a11"><polygon points="-95,-167 0,-202 95,-167 0,-132" fill="#c9d4ff" fill-opacity=".9"/><polygon points="-95,-167 0,-132 0,-117 -95,-152" fill="#7d8bd6"/><polygon points="0,-132 95,-167 95,-152 0,-117" fill="#5563b0"/></g>
+<line x1="0" y1="-206" x2="0" y2="-218" stroke="#fff" stroke-opacity=".7"/>
+<text x="0" y="-226" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#fff" letter-spacing="2">PRÉDIO 3D · ANDAR POR ANDAR</text>
+<text x="208" y="-6" class="sans" font-size="13" fill="#ffb27a">lote rastreado</text></g>
+<rect class="scan" x="0" y="0" width="1200" height="2" fill="#00e5ff" opacity=".18"/>
+<g transform="translate(60,0)">
+<rect x="0" y="66" width="208" height="30" rx="15" fill="#00e5ff" fill-opacity=".07" stroke="#00e5ff" stroke-opacity=".4"/>
+<circle class="pul" cx="20" cy="81" r="4.5" fill="#22ff88"/>
+<text x="34" y="86" class="mono" font-size="13" fill="#00e5ff">em uso em São Paulo</text>
+<text x="0" y="146" class="mono" font-size="16" fill="#9aa3c7" letter-spacing="3">NEXORA TEAM · EDIÇÃO DE VÍDEO</text>
+<text x="-3" y="214" class="sans" font-size="54" font-weight="800" fill="url(#t)" letter-spacing="1">VÍDEOS IMOBILIÁRIOS</text>
+<text x="0" y="258" class="sans" font-size="21" fill="#e8ecff">Do book e do drone ao anúncio pronto para vender.</text>
+<text x="0" y="300" class="mono" font-size="15" fill="#9aa3c7">&gt; prédio 3D no drone · maquete → planta · mapa<tspan class="cur" fill="#00e5ff"> ▌</tspan></text>
+</g>
+<rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="url(#t)" stroke-opacity=".5" stroke-width="2"/>
+</g></svg>
