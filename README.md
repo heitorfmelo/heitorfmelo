@@ -32,6 +32,8 @@ Sou **Heitor Freitas Melo**, desenvolvedor Full Stack em **Aracaju/SE**, bachare
 
 Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo em sistemas que a equipe usa todo dia: banco de dados, regras de negócio, telas, app no celular e servidor no ar. Tudo com a marca do cliente, segurança, LGPD e acessibilidade.
 
+Os cinco sistemas web da Nexora são em **TypeScript**, com **Next.js, React, NestJS e PostgreSQL**: 5.446 testes automatizados, 129 tentativas de ataque barradas e 600 pessoas usando ao mesmo tempo com o banco cheio, sem erro. Se algo falhar, a tela de **Diagnóstico** mostra o que foi.
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
 ### 🧊 Produtos Nexora
@@ -161,7 +163,7 @@ Motor próprio que monta vídeos verticais de lançamento imobiliário a partir 
 ### 🛠️ Tecnologias que eu domino
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,flask,mysql,postgres,sqlite,js,html,css,bootstrap,threejs,flutter,dart,androidstudio,firebase,docker,linux,nginx,git,github,githubactions,vscode,gcp&theme=dark&perline=11" alt="Stack">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,nestjs,prisma,postgres,mysql,py,flask,js,html,css,bootstrap,threejs,flutter,dart,firebase,docker,linux,nginx,git,github,githubactions,vscode,gcp,androidstudio,sqlite,vitest&theme=dark&perline=10" alt="Stack">
   <br><br>
   <img src="./assets/stack.svg" alt="Tecnologias por área: back-end, front-end, mobile, banco de dados, infra, integrações, relatórios, qualidade e segurança" width="100%">
 </div>
