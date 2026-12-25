@@ -143,7 +143,7 @@ Além dos sistemas, faço **vídeos para corretores, imobiliárias e construtora
 
 #### 🏢 Vídeos imobiliários · em uso por uma empresa de São Paulo
 
-<a href="./videos-imobiliarios"><img src="./assets/cards/motor-videos.jpg" alt="Prédio em 3D montando sobre a filmagem do drone e planta do apartamento em 3D" width="100%"></a>
+<a href="https://github.com/heitorfmelo/videos-imobiliarios"><img src="./assets/cards/motor-videos.jpg" alt="Prédio em 3D montando sobre a filmagem do drone e planta do apartamento em 3D" width="100%"></a>
 
 Vídeo de lançamento de **61 s** feito a partir do **book do empreendimento** (perspectivas, implantação, plantas, mapa e FAQ de medidas), das **tomadas de drone** e da **gravação da corretora no celular**. Aprovado pelo cliente depois de 8 versões revisadas e hoje **em uso por uma empresa de São Paulo**.
 
@@ -156,11 +156,11 @@ Vídeo de lançamento de **61 s** feito a partir do **book do empreendimento** (
 
 `Blender (Python)` `Cycles` `OpenCV` `NumPy` `FFmpeg` `Whisper`
 
-**👉 [Ver o case completo, com os arquivos usados e os formatos que eu faço](./videos-imobiliarios)**
+**👉 [Ver o case completo, com os arquivos usados e os formatos que eu faço](https://github.com/heitorfmelo/videos-imobiliarios)**
 
 #### 🎤 Agenda animada · modelo aprovado
 
-<a href="./agenda-animada"><img src="./agenda-animada/docs/roteiro.svg" alt="Roteiro da agenda animada: apresentação, mergulho pela lente no drop, lista com marcador, volta rebobinando e segunda passada" width="100%"></a>
+<a href="https://github.com/heitorfmelo/agenda-animada"><img src="./assets/cards/agenda-roteiro.svg" alt="Roteiro da agenda animada: apresentação, mergulho pela lente no drop, lista com marcador, volta rebobinando e segunda passada" width="100%"></a>
 
 Flyer de shows em vídeo vertical para cantores, DJs, bandas e casas de show. O modelo do cartaz de papel com a jaqueta rabiscada foi **aprovado como base das próximas agendas**, e já há artistas interessados.
 
@@ -172,7 +172,7 @@ Flyer de shows em vídeo vertical para cantores, DJs, bandas e casas de show. O 
 
 `C` `OpenMP` `Python` `NumPy` `Three.js` `FFmpeg`
 
-**👉 [Ver o case completo, com o roteiro e os arquivos usados](./agenda-animada)**
+**👉 [Ver o case completo, com o roteiro e os arquivos usados](https://github.com/heitorfmelo/agenda-animada)**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
