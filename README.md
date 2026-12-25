@@ -139,40 +139,30 @@ Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/apl
 
 ### 🎬 Edição de vídeo e motion · também faço para você
 
-Além dos sistemas, faço **vídeos para corretores, imobiliárias e construtoras** e **agendas de shows animadas** para artistas. Cada vídeo sai de um motor próprio, com os arquivos do cliente e revisão até a aprovação.
+Além dos sistemas, edito **vídeos para corretores, imobiliárias e construtoras** e faço **agendas de shows animadas** para artistas, com os arquivos do cliente e revisão até a aprovação.
 
-#### 🏢 Vídeos imobiliários · em uso por uma empresa de São Paulo
+#### 🏢 Edição de vídeo para corretores · em uso por uma empresa de São Paulo
 
-<a href="https://github.com/heitorfmelo/videos-imobiliarios"><img src="./assets/cards/motor-videos.jpg" alt="Prédio em 3D montando sobre a filmagem do drone e planta do apartamento em 3D" width="100%"></a>
+<a href="https://github.com/heitorfmelo/videos-imobiliarios"><img src="./assets/cards/corretor-takes.jpg" alt="Takes do vídeo para corretores: letreiro na rodovia, imagem do book com relevo e mapa com os pinos do entorno" width="100%"></a>
 
-Vídeo de lançamento de **61 s** feito a partir do **book do empreendimento** (perspectivas, implantação, plantas, mapa e FAQ de medidas), das **tomadas de drone** e da **gravação da corretora no celular**. Aprovado pelo cliente depois de 8 versões revisadas e hoje **em uso por uma empresa de São Paulo**.
+Vídeo de lançamento de **61 s** editado a partir do **book do empreendimento**, das **tomadas de drone** e da **gravação da corretora no celular**. Aprovado pelo cliente depois de 8 versões revisadas e hoje **em uso por uma empresa de São Paulo**.
 
-- 🎯 Câmera do drone rastreada quadro a quadro, calibrada pelos cantos do lote e pela altura de uma torre vizinha
-- 🏢 Prédio gerado por código no Blender, fiel às medidas do book, montando pavimento por pavimento sobre o terreno filmado
-- 📐 A câmera entra na maquete, os pavimentos sobem e aparece a planta do apartamento em 3D, com os cômodos nomeados
-- 🗺️ Mapa do entorno por categoria, cada ponto com nome e tempo de carro
-- 🗣️ Corretora recortada quadro a quadro, com as palavras grandes passando atrás dela
-- 🎙️ Cortes no silêncio medido da voz, efeitos baixos e variados, volume no padrão das redes e duas versões (com e sem trilha)
+- 📍 Nome dos lugares preso em cima de cada local filmado pelo drone
+- 🖼️ Imagens do book com relevo, que ganham movimento sem deformar nada
+- 🗺️ Mapa do entorno com os pinos por categoria, cada ponto com nome e tempo de carro
+- 🗣️ Palavras grandes passando atrás da corretora enquanto ela fala
+- 🏢 Quando ajuda a vender, entram também o prédio no terreno e a planta do apartamento
+- 🎙️ Cortes no silêncio da voz, efeitos baixos, volume no padrão das redes e duas versões (com e sem trilha)
 
-`Blender (Python)` `Cycles` `OpenCV` `NumPy` `FFmpeg` `Whisper`
+**👉 [Ver o case completo](https://github.com/heitorfmelo/videos-imobiliarios) · [💬 Pedir um vídeo assim](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(case%20de%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20para%20corretores)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio.)**
 
-**👉 [Ver o case completo, com os arquivos usados e os formatos que eu faço](https://github.com/heitorfmelo/videos-imobiliarios)**
+#### 🎤 Agenda de shows animada · exemplo
 
-#### 🎤 Agenda animada · modelo aprovado
+<a href="https://github.com/heitorfmelo/agenda-animada"><img src="./assets/cards/agenda-exemplo.jpg" alt="Exemplo de agenda animada: capa com o artista, close e a lista de shows do mês" width="100%"></a>
 
-<a href="https://github.com/heitorfmelo/agenda-animada"><img src="./assets/cards/agenda-animada.jpg" alt="Agenda animada: capa pronta, mergulho pela lente dos óculos e lista de shows com marcador" width="100%"></a>
+A agenda do mês em vídeo vertical para cantores, DJs, bandas e casas de show postarem no Reels, no TikTok e no status. O vídeo acima é um exemplo com datas fictícias: **cada cliente recebe arte e edição próprias**.
 
-Flyer de shows em vídeo vertical para cantores, DJs, bandas e casas de show. O modelo do cartaz de papel com a jaqueta rabiscada foi **aprovado como base das próximas agendas**, e já há artistas interessados.
-
-- 🖼️ Quadro 0 é a capa pronta, para virar a miniatura no feed
-- 🕶️ Entrada pela lente dos óculos do artista no exato momento do drop, medido no grave da música com precisão de 10 ms
-- 🖍️ Desenhos nascendo na jaqueta, marcador passando por todos os shows e o vídeo inteiro repetindo duas vezes, com a música sem corte
-- ⏪ Volta rebobinando o mesmo filme de trás para a frente, sem pular nem travar
-- ⚙️ Render próprio em C com OpenMP: câmera 2,5D sobre a foto, borrão de movimento e tremor de tela
-
-`C` `OpenMP` `Python` `NumPy` `Three.js` `FFmpeg`
-
-**👉 [Ver o case completo, com o roteiro e os arquivos usados](https://github.com/heitorfmelo/agenda-animada)**
+**👉 [Ver o exemplo](https://github.com/heitorfmelo/agenda-animada) · [💬 Quero a minha agenda](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(agenda%20de%20shows%20animada)%20e%20quero%20a%20minha%20agenda%20animada.)**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
