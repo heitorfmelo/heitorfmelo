@@ -34,7 +34,7 @@ Na TV Atalaia, fiz os sistemas internos que a equipe usava todo dia: o refeitór
 
 Pela Nexora Team, desenvolvo produtos próprios (Estoque, Refeitório, Agenda, Studio e Rádio) e sistemas sob medida. Os cinco sistemas web são em TypeScript, com Next.js, React, NestJS e PostgreSQL. Juntos, somam 5.446 testes automatizados e passaram por 129 tentativas de ataque e por um teste com 600 pessoas usando ao mesmo tempo, sem erro.
 
-Também edito vídeos para corretores e imobiliárias, um deles em uso por uma empresa de São Paulo, e faço agendas de shows animadas para artistas: [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) e [agenda animada](https://github.com/heitorfmelo/agenda-animada).
+Também edito vídeos para corretores e imobiliárias, um deles em uso por uma empresa de São Paulo, e faço flyers animados para artistas: [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) e [agenda animada](https://github.com/heitorfmelo/agenda-animada).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
@@ -139,15 +139,15 @@ Depois dessa experiência, criei o [Nexora Rádio](https://github.com/heitorfmel
 
 ### 🎬 Vídeos
 
-#### Edição de vídeo para corretores
+#### Edição de vídeos para corretores
 
 <a href="https://github.com/heitorfmelo/videos-imobiliarios"><img src="./assets/cards/corretor-takes.jpg" alt="Takes do vídeo para corretores: letreiro na rodovia, imagem do book com relevo e mapa com os pinos do entorno" width="100%"></a>
 
-Vídeo de 61 segundos para o lançamento de um residencial, montado com o book do empreendimento, as tomadas de drone e a gravação da corretora no celular. Passou por 8 revisões com o cliente e hoje está em uso por uma empresa de São Paulo.
+Edição de um vídeo de 61 segundos para o lançamento de um residencial, com a gravação da corretora no celular, as tomadas de drone e o book do empreendimento. Passou por 8 revisões com o cliente e hoje está em uso por uma empresa de São Paulo.
 
-Os nomes dos lugares aparecem presos em cima de cada local filmado, as imagens do book ganham movimento com relevo e o mapa mostra o entorno por categoria, com o tempo de carro até cada ponto. Os cortes respeitam a fala da corretora, e o vídeo foi entregue com e sem trilha.
+Os nomes dos lugares aparecem presos em cima de cada local filmado, as imagens do book ganham movimento com relevo e o mapa mostra o entorno por categoria, com o tempo de carro até cada ponto. Os cortes respeitam a fala da corretora, e o vídeo foi entregue com e sem trilha. As letras em 3D entram em qualquer edição; a planta e o prédio em 3D, quando o cliente manda os arquivos do projeto.
 
-[Ver o case completo](https://github.com/heitorfmelo/videos-imobiliarios) · [Pedir um vídeo pelo WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(case%20de%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20para%20corretores)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio.)
+[Ver o case completo](https://github.com/heitorfmelo/videos-imobiliarios) · [Pedir uma edição pelo WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(case%20de%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20para%20corretores)%20e%20quero%20editar%20um%20v%C3%ADdeo%20de%20im%C3%B3vel.)
 
 #### Agenda de shows animada
 
