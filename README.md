@@ -90,12 +90,12 @@ Também edito vídeos para corretores e imobiliárias, um deles em uso por uma e
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/heitorfmelo/nexora-agenda#-case-de-sucesso--tv-atalaia"><img src="./assets/cards/escalas.svg" alt="Escalas e Gravações · TV Atalaia" width="100%"></a><br>
-<a href="https://github.com/heitorfmelo/nexora-agenda#-case-de-sucesso--tv-atalaia"><b>Ver case das Escalas e Gravações</b></a>
+<a href="https://github.com/heitorfmelo/nexora-agenda"><img src="./assets/cards/escalas.svg" alt="Escalas e Gravações · TV Atalaia" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/nexora-agenda"><b>Ver case das Escalas e Gravações</b></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/heitorfmelo/sistema-cantina#-case-de-sucesso--tv-atalaia"><img src="./assets/cards/refeitoriotv.svg" alt="Refeitório · TV Atalaia" width="100%"></a><br>
-<a href="https://github.com/heitorfmelo/sistema-cantina#-case-de-sucesso--tv-atalaia"><b>Ver case do Refeitório</b></a>
+<a href="https://github.com/heitorfmelo/sistema-cantina"><img src="./assets/cards/refeitoriotv.svg" alt="Refeitório · TV Atalaia" width="100%"></a><br>
+<a href="https://github.com/heitorfmelo/sistema-cantina"><b>Ver case do Refeitório</b></a>
 </td>
 </tr>
 <tr>
