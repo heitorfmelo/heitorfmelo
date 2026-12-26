@@ -2,7 +2,7 @@
 
 <a href="https://heitorfmelo.github.io"><img src="./assets/nexora-hero.svg" alt="Nexora Team · Heitor Freitas Melo" width="100%"></a>
 
-<a href="https://heitorfmelo.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&lines=Desenvolvedor+Full+Stack+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+NestJS;Sistemas+que+tiram+a+sua+empresa+do+papel.;Estoque+%E2%80%A2+Refeit%C3%B3rio+%E2%80%A2+Agenda+%E2%80%A2+Studio+%E2%80%A2+R%C3%A1dio;Do+banco+de+dados+%C3%A0+tela+do+celular.;V%C3%ADdeos+para+corretores+%E2%80%A2+Agendas+animadas;Feito+em+Aracaju%2FSE+%F0%9F%8C%8A" alt="Digitando"></a>
+<a href="https://heitorfmelo.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&lines=Desenvolvedor+Full+Stack+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+NestJS;Sistemas+que+tiram+a+sua+empresa+do+papel.;Estoque+%E2%80%A2+Refeit%C3%B3rio+%E2%80%A2+Agenda+%E2%80%A2+Studio+%E2%80%A2+R%C3%A1dio;Do+banco+de+dados+%C3%A0+tela+do+celular.;V%C3%ADdeos+para+corretores+%E2%80%A2+Agendas+animadas" alt="Digitando"></a>
 
 <a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="./assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
@@ -28,29 +28,13 @@
 
 ### ⚡ Quem sou
 
-Sou **Heitor Freitas Melo**, desenvolvedor **Full Stack** de **Aracaju/SE**, bacharel em Sistemas de Informação pela **Universidade Tiradentes (UNIT)** e criador da **Nexora Team**. Antes de programar, trabalhei com suporte técnico, redes e operação, e isso mudou meu jeito de desenvolver: **penso no problema da empresa antes do código**.
+Sou desenvolvedor full stack, formado em Sistemas de Informação pela UNIT. Antes de programar, passei quase dois anos no suporte técnico e em redes, e foi ali que peguei o hábito de entender como a empresa trabalha antes de escrever a primeira linha de código.
 
-Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo em sistemas que a equipe usa todo dia: banco de dados, regras de negócio, telas, app no celular e servidor no ar. Tudo com a marca do cliente, segurança, LGPD e acessibilidade.
+Na TV Atalaia, fiz os sistemas internos que a equipe usava todo dia: o refeitório com terminal e ticket, as escalas de gravação, o app das rádios que está na Google Play e na App Store, o fluxo de memorandos e o visual novo do GLPI. Na GSI Alimentação, mantenho o sistema de gestão e o site em produção.
 
-**🧩 O que eu faço**
+Pela Nexora Team, desenvolvo produtos próprios (Estoque, Refeitório, Agenda, Studio e Rádio) e sistemas sob medida. Os cinco sistemas web são em TypeScript, com Next.js, React, NestJS e PostgreSQL. Juntos, somam 5.446 testes automatizados e passaram por 129 tentativas de ataque e por um teste com 600 pessoas usando ao mesmo tempo, sem erro.
 
-- 🏢 **Sistemas sob medida para empresas**, da primeira conversa ao servidor no ar, com suporte depois da entrega
-- 🧊 **Produtos Nexora** prontos para implantar: Estoque, Refeitório, Agenda, Studio e Rádio
-- 📱 **Apps para Android e iPhone**, publicados na Google Play e na App Store
-- 🌐 **Sites e portais com gerenciador próprio**, para a empresa atualizar sem depender de ninguém
-- 🎬 **Vídeos para corretores e imobiliárias** e **agendas de shows animadas** para artistas
-
-**🏆 Onde já entreguei**
-
-- **GSI Alimentação:** sistema de gestão e site da empresa, que mantenho em produção
-- **TV Atalaia (Record TV):** refeitório com terminal e ticket, escalas e gravações, app das rádios nas lojas, fluxo de memorandos e novo visual do GLPI
-- **Lançamento imobiliário em São Paulo:** vídeo para corretores hoje em uso por uma empresa de lá
-
-**🛡️ Como eu entrego**
-
-Os cinco sistemas web da Nexora são em **TypeScript**, com **Next.js, React, NestJS e PostgreSQL**: **5.446 testes automatizados**, **129 tentativas de ataque barradas** e **600 pessoas usando ao mesmo tempo** com o banco cheio, sem erro. Se algo falhar, a tela de **Diagnóstico** mostra o que foi. Cada sistema é testado como cliente, como empresa contratante e como concorrente antes de chegar a você.
-
-**🤝 Aberto a vagas de desenvolvedor Full Stack e a projetos sob medida.** Veja os cases de vídeo: 🏢 [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) · 🎤 [agenda animada](https://github.com/heitorfmelo/agenda-animada).
+Também edito vídeos para corretores e imobiliárias, um deles em uso por uma empresa de São Paulo, e faço agendas de shows animadas para artistas: [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) e [agenda animada](https://github.com/heitorfmelo/agenda-animada).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
@@ -153,32 +137,25 @@ Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/apl
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
-### 🎬 Edição de vídeo e motion · também faço para você
+### 🎬 Vídeos
 
-Além dos sistemas, edito **vídeos para corretores, imobiliárias e construtoras** e faço **agendas de shows animadas** para artistas, com os arquivos do cliente e revisão até a aprovação.
-
-#### 🏢 Edição de vídeo para corretores · em uso por uma empresa de São Paulo
+#### Edição de vídeo para corretores
 
 <a href="https://github.com/heitorfmelo/videos-imobiliarios"><img src="./assets/cards/corretor-takes.jpg" alt="Takes do vídeo para corretores: letreiro na rodovia, imagem do book com relevo e mapa com os pinos do entorno" width="100%"></a>
 
-Vídeo de lançamento de **61 s** editado a partir do **book do empreendimento**, das **tomadas de drone** e da **gravação da corretora no celular**. Aprovado pelo cliente depois de 8 versões revisadas e hoje **em uso por uma empresa de São Paulo**.
+Vídeo de 61 segundos para o lançamento de um residencial, montado com o book do empreendimento, as tomadas de drone e a gravação da corretora no celular. Passou por 8 revisões com o cliente e hoje está em uso por uma empresa de São Paulo.
 
-- 📍 Nome dos lugares preso em cima de cada local filmado pelo drone
-- 🖼️ Imagens do book com relevo, que ganham movimento sem deformar nada
-- 🗺️ Mapa do entorno com os pinos por categoria, cada ponto com nome e tempo de carro
-- 🗣️ Palavras grandes passando atrás da corretora enquanto ela fala
-- 🏢 Quando ajuda a vender, entram também o prédio no terreno e a planta do apartamento
-- 🎙️ Cortes no silêncio da voz, efeitos baixos, volume no padrão das redes e duas versões (com e sem trilha)
+Os nomes dos lugares aparecem presos em cima de cada local filmado, as imagens do book ganham movimento com relevo e o mapa mostra o entorno por categoria, com o tempo de carro até cada ponto. Os cortes respeitam a fala da corretora, e o vídeo foi entregue com e sem trilha.
 
-**👉 [Ver o case completo](https://github.com/heitorfmelo/videos-imobiliarios) · [💬 Pedir um vídeo assim](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(case%20de%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20para%20corretores)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio.)**
+[Ver o case completo](https://github.com/heitorfmelo/videos-imobiliarios) · [Pedir um vídeo pelo WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(case%20de%20edi%C3%A7%C3%A3o%20de%20v%C3%ADdeo%20para%20corretores)%20e%20quero%20um%20v%C3%ADdeo%20para%20o%20meu%20lan%C3%A7amento%20imobili%C3%A1rio.)
 
-#### 🎤 Agenda de shows animada · exemplo
+#### Agenda de shows animada
 
 <a href="https://github.com/heitorfmelo/agenda-animada"><img src="./assets/cards/agenda-exemplo.jpg" alt="Exemplo de agenda animada: capa com o artista, close e a lista de shows do mês" width="100%"></a>
 
-A agenda do mês em vídeo vertical para cantores, DJs, bandas e casas de show postarem no Reels, no TikTok e no status. O vídeo acima é um exemplo com datas fictícias: **cada cliente recebe arte e edição próprias**.
+A agenda do mês em vídeo vertical, para cantores, DJs, bandas e casas de show postarem no Reels, no TikTok e no status. O vídeo acima é um exemplo com datas fictícias. Cada cliente recebe uma arte e uma edição feitas para ele.
 
-**👉 [Ver o exemplo](https://github.com/heitorfmelo/agenda-animada) · [💬 Quero a minha agenda](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(agenda%20de%20shows%20animada)%20e%20quero%20a%20minha%20agenda%20animada.)**
+[Ver o exemplo](https://github.com/heitorfmelo/agenda-animada) · [Pedir a minha agenda pelo WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(agenda%20de%20shows%20animada)%20e%20quero%20a%20minha%20agenda%20animada.)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
