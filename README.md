@@ -129,7 +129,7 @@ Aplicativo oficial das rádios da **Rede Atalaia** (Aracaju/SE), que desenvolvi 
 `Flutter` `Dart` `Firebase` `Just Audio`
 
 [Ver o case no portfólio 3D](https://heitorfmelo.github.io/#atalaia)<br>
-Dessa experiência nasceu o **[Nexora Rádio](https://github.com/heitorfmelo/aplicativo-radio)**.
+Depois dessa experiência, criei o [Nexora Rádio](https://github.com/heitorfmelo/aplicativo-radio), um app próprio que sai com a marca de cada emissora.
 
 </td>
 </tr>
