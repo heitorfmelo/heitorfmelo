@@ -34,7 +34,7 @@ Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo 
 
 Os cinco sistemas web da Nexora são em **TypeScript**, com **Next.js, React, NestJS e PostgreSQL**: 5.446 testes automatizados, 129 tentativas de ataque barradas e 600 pessoas usando ao mesmo tempo com o banco cheio, sem erro. Se algo falhar, a tela de **Diagnóstico** mostra o que foi.
 
-Também faço **vídeos para corretores e imobiliárias** (um deles já em uso por uma empresa de São Paulo) e **agendas de shows animadas** para artistas. [Ver os cases de vídeo](#-edição-de-vídeo-e-motion--também-faço-para-você).
+Também faço **vídeos para corretores e imobiliárias** (um deles já em uso por uma empresa de São Paulo) e **agendas de shows animadas** para artistas. Veja os cases: 🏢 [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) · 🎤 [agenda animada](https://github.com/heitorfmelo/agenda-animada).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
