@@ -2,7 +2,7 @@
 
 <a href="https://heitorfmelo.github.io"><img src="./assets/nexora-hero.svg" alt="Nexora Team · Heitor Freitas Melo" width="100%"></a>
 
-<a href="https://heitorfmelo.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&lines=Sistemas+que+tiram+a+sua+empresa+do+papel.;Estoque+%E2%80%A2+Refeit%C3%B3rio+%E2%80%A2+Agenda+%E2%80%A2+Studio+%E2%80%A2+R%C3%A1dio;Do+banco+de+dados+%C3%A0+tela+do+celular.;Feito+em+Aracaju%2FSE+%F0%9F%8C%8A" alt="Digitando"></a>
+<a href="https://heitorfmelo.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&lines=Desenvolvedor+Full+Stack+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+NestJS;Sistemas+que+tiram+a+sua+empresa+do+papel.;Estoque+%E2%80%A2+Refeit%C3%B3rio+%E2%80%A2+Agenda+%E2%80%A2+Studio+%E2%80%A2+R%C3%A1dio;Do+banco+de+dados+%C3%A0+tela+do+celular.;V%C3%ADdeos+para+corretores+%E2%80%A2+Agendas+animadas;Feito+em+Aracaju%2FSE+%F0%9F%8C%8A" alt="Digitando"></a>
 
 <a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="./assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
@@ -28,13 +28,29 @@
 
 ### ⚡ Quem sou
 
-Sou **Heitor Freitas Melo**, desenvolvedor Full Stack em **Aracaju/SE**, bacharel em Sistemas de Informação pela UNIT e criador da **Nexora Team**.
+Sou **Heitor Freitas Melo**, desenvolvedor **Full Stack** de **Aracaju/SE**, bacharel em Sistemas de Informação pela **Universidade Tiradentes (UNIT)** e criador da **Nexora Team**. Antes de programar, trabalhei com suporte técnico, redes e operação, e isso mudou meu jeito de desenvolver: **penso no problema da empresa antes do código**.
 
 Pego processos que rodam no papel, na planilha ou no "boca a boca" e transformo em sistemas que a equipe usa todo dia: banco de dados, regras de negócio, telas, app no celular e servidor no ar. Tudo com a marca do cliente, segurança, LGPD e acessibilidade.
 
-Os cinco sistemas web da Nexora são em **TypeScript**, com **Next.js, React, NestJS e PostgreSQL**: 5.446 testes automatizados, 129 tentativas de ataque barradas e 600 pessoas usando ao mesmo tempo com o banco cheio, sem erro. Se algo falhar, a tela de **Diagnóstico** mostra o que foi.
+**🧩 O que eu faço**
 
-Também faço **vídeos para corretores e imobiliárias** (um deles já em uso por uma empresa de São Paulo) e **agendas de shows animadas** para artistas. Veja os cases: 🏢 [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) · 🎤 [agenda animada](https://github.com/heitorfmelo/agenda-animada).
+- 🏢 **Sistemas sob medida para empresas**, da primeira conversa ao servidor no ar, com suporte depois da entrega
+- 🧊 **Produtos Nexora** prontos para implantar: Estoque, Refeitório, Agenda, Studio e Rádio
+- 📱 **Apps para Android e iPhone**, publicados na Google Play e na App Store
+- 🌐 **Sites e portais com gerenciador próprio**, para a empresa atualizar sem depender de ninguém
+- 🎬 **Vídeos para corretores e imobiliárias** e **agendas de shows animadas** para artistas
+
+**🏆 Onde já entreguei**
+
+- **GSI Alimentação:** sistema de gestão e site da empresa, que mantenho em produção
+- **TV Atalaia (Record TV):** refeitório com terminal e ticket, escalas e gravações, app das rádios nas lojas, fluxo de memorandos e novo visual do GLPI
+- **Lançamento imobiliário em São Paulo:** vídeo para corretores hoje em uso por uma empresa de lá
+
+**🛡️ Como eu entrego**
+
+Os cinco sistemas web da Nexora são em **TypeScript**, com **Next.js, React, NestJS e PostgreSQL**: **5.446 testes automatizados**, **129 tentativas de ataque barradas** e **600 pessoas usando ao mesmo tempo** com o banco cheio, sem erro. Se algo falhar, a tela de **Diagnóstico** mostra o que foi. Cada sistema é testado como cliente, como empresa contratante e como concorrente antes de chegar a você.
+
+**🤝 Aberto a vagas de desenvolvedor Full Stack e a projetos sob medida.** Veja os cases de vídeo: 🏢 [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) · 🎤 [agenda animada](https://github.com/heitorfmelo/agenda-animada).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
