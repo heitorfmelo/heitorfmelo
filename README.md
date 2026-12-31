@@ -2,7 +2,7 @@
 
 <a href="https://heitorfmelo.github.io"><img src="./assets/nexora-hero.svg" alt="Nexora Team · Heitor Freitas Melo" width="100%"></a>
 
-<a href="https://heitorfmelo.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&lines=Desenvolvedor+Full+Stack+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+NestJS;Sistemas+que+tiram+a+sua+empresa+do+papel.;Estoque+%E2%80%A2+Refeit%C3%B3rio+%E2%80%A2+Agenda+%E2%80%A2+Studio+%E2%80%A2+R%C3%A1dio;Do+banco+de+dados+%C3%A0+tela+do+celular.;V%C3%ADdeos+para+corretores+%E2%80%A2+Agendas+animadas" alt="Digitando"></a>
+<a href="https://heitorfmelo.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=00E5FF&center=true&vCenter=true&width=760&lines=Desenvolvedor+Full+Stack+%C2%B7+TypeScript+%C2%B7+Next.js+%C2%B7+NestJS;Sistemas+que+tiram+a+sua+empresa+do+papel.;Estoque+%E2%80%A2+Refeit%C3%B3rio+%E2%80%A2+Agenda+%E2%80%A2+Studio+%E2%80%A2+R%C3%A1dio;Do+banco+de+dados+%C3%A0+tela+do+celular.;Sites+%E2%80%A2+Lojas+online+%E2%80%A2+V%C3%ADdeos" alt="Digitando"></a>
 
 <a href="https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20e%20quero%20saber%20mais%20sobre%20os%20sistemas%20Nexora."><img src="./assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="./assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
@@ -32,9 +32,9 @@ Sou desenvolvedor full stack, formado em Sistemas de Informação pela UNIT. Ant
 
 Na TV Atalaia, fiz os sistemas internos que a equipe usava todo dia: o refeitório com terminal e ticket, as escalas de gravação, o app das rádios que está na Google Play e na App Store, o fluxo de memorandos e o visual novo do GLPI. Na GSI Alimentação, mantenho o sistema de gestão e o site em produção.
 
-Pela Nexora Team, desenvolvo produtos próprios (Estoque, Refeitório, Agenda, Studio e Rádio) e sistemas sob medida. Os cinco sistemas web são em TypeScript, com Next.js, React, NestJS e PostgreSQL. Juntos, somam 5.446 testes automatizados e passaram por 129 tentativas de ataque e por um teste com 600 pessoas usando ao mesmo tempo, sem erro.
+Pela Nexora Team, desenvolvo produtos próprios (Estoque, Refeitório, Agenda, Studio e Rádio) e sistemas sob medida. Os sistemas web são em TypeScript, com Next.js, React, NestJS e PostgreSQL. Com o app de rádio, somam 7.438 testes automatizados. Também passaram por 355 tentativas de ataque e por um teste com 600 pessoas usando ao mesmo tempo, sem erro.
 
-Também edito vídeos para corretores e imobiliárias, um deles em uso por uma empresa de São Paulo, e faço flyers animados para artistas: [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) e [agenda animada](https://github.com/heitorfmelo/agenda-animada).
+Também faço sites e lojas online, com painel para a equipe atualizar. Edito vídeos para corretores e imobiliárias, um deles em uso por uma empresa de São Paulo, e faço flyers animados para artistas: [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) e [agenda animada](https://github.com/heitorfmelo/agenda-animada).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
@@ -129,7 +129,7 @@ Aplicativo oficial das rádios da **Rede Atalaia** (Aracaju/SE), que desenvolvi 
 `Flutter` `Dart` `Firebase` `Just Audio`
 
 [Ver o case no portfólio 3D](https://heitorfmelo.github.io/#atalaia)<br>
-Depois dessa experiência, criei o [Nexora Rádio](https://github.com/heitorfmelo/aplicativo-radio), um app próprio que sai com a marca de cada emissora.
+Depois dessa experiência, criei o [Nexora Rádio](https://github.com/heitorfmelo/aplicativo-radio), um app com a marca de cada emissora e um painel para a equipe cuidar da programação, dos recados, da audiência e do patrocínio.
 
 </td>
 </tr>
