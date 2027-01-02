@@ -23,6 +23,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
+<a href="https://heitorfmelo.github.io/sede/"><img src="./assets/cards/sede-vila.jpg" alt="Vila Nexora à noite, em pixel art: a sede, a Nexora Mídia, a rádio, a TV, os arcos da orla e a praia" width="100%"></a>
 <p align="center"><b>🕹️ <a href="https://heitorfmelo.github.io/sede/">Entrar na Sede Nexora: meu portfólio jogável em pixel art</a></b></p>
 <p align="center"><b>📁 <a href="https://heitorfmelo.github.io/portfolio/">Ver o portfólio completo, com as telas de cada sistema</a></b></p>
 
@@ -34,7 +35,7 @@ Na TV Atalaia, fiz os sistemas internos que a equipe usava todo dia: o refeitór
 
 Pela Nexora Team, desenvolvo produtos próprios (Estoque, Refeitório, Agenda, Studio e Rádio) e sistemas sob medida. Os sistemas web são em TypeScript, com Next.js, React, NestJS e PostgreSQL. Com o app de rádio, somam 7.438 testes automatizados. Também passaram por 355 tentativas de ataque e por um teste com 600 pessoas usando ao mesmo tempo, sem erro.
 
-Também faço sites e lojas online, com painel para a equipe atualizar. Edito vídeos para corretores e imobiliárias, um deles em uso por uma empresa de São Paulo, e faço flyers animados para artistas: [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) e [agenda animada](https://github.com/heitorfmelo/agenda-animada).
+Também faço sites e lojas online, com painel para a equipe atualizar. Edito vídeos para corretores e imobiliárias, um deles em uso por uma empresa de São Paulo, e faço flyers animados para artistas: [vídeos para corretores](https://github.com/heitorfmelo/videos-imobiliarios) e [agenda animada](https://github.com/heitorfmelo/agenda-animada). Os comerciais em 3D dos meus sistemas também são meus, do roteiro ao som.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
@@ -156,6 +157,16 @@ Os nomes dos lugares aparecem presos em cima de cada local filmado, as imagens d
 A agenda do mês em vídeo vertical, para cantores, DJs, bandas e casas de show postarem no Reels, no TikTok e no status. O vídeo acima é um exemplo com datas fictícias. Cada cliente recebe uma arte e uma edição feitas para ele.
 
 [Ver o exemplo](https://github.com/heitorfmelo/agenda-animada) · [Pedir a minha agenda pelo WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20seu%20perfil%20no%20GitHub%20(agenda%20de%20shows%20animada)%20e%20quero%20a%20minha%20agenda%20animada.)
+
+#### Comerciais em 3D dos sistemas Nexora
+
+<a href="https://www.instagram.com/_nexorateam/"><img src="./assets/cards/comerciais.jpg" alt="Capas dos seis comerciais: Estoque, Refeitório, Agenda, Studio, Rádio e Licenças" width="100%"></a>
+
+Cada sistema ganhou o próprio comercial, num cenário diferente: o galpão, o refeitório, o estúdio de TV, a barbearia, a rádio e a sala de servidores. Um sétimo filme, de 55 segundos, começa com uma fila de dominós com os problemas de uma empresa e termina com as mesmas peças montando o símbolo da Nexora.
+
+Escrevi os roteiros e programei cenário, luz, câmera e a física dos dominós em Python no Blender. As telas são gravações dos sistemas funcionando, com dados fictícios.
+
+[Assistir no Instagram](https://www.instagram.com/_nexorateam/) · [Ver o case no portfólio](https://heitorfmelo.github.io/portfolio/#comerciais-nexora)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00e5ff,50:8b5cf6,100:ff2bd6&height=2&section=header" width="100%">
 
